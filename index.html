@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>帝王评鉴录</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>帝王评鉴录</h1>
+
+  <!-- 登基前 -->
+  <div id="start-screen" class="screen">
+    <div class="stats">
+      <p class="stats-title">—— 国势 ——</p>
+      <p><span>国库</span><span>5000万两</span></p>
+      <p><span>民心</span><span>80</span></p>
+      <p><span>军力</span><span>75</span></p>
+    </div>
+    <div class="stats">
+      <p class="stats-title">—— 皇帝能力 ——</p>
+      <p><span>军事</span><span>50</span></p>
+      <p><span>政治</span><span>50</span></p>
+      <p><span>经济</span><span>50</span></p>
+      <p><span>民生</span><span>50</span></p>
+      <p><span>改革</span><span>50</span></p>
+    </div>
+    <button type="button" id="btn-ascend">【登基为帝】</button>
+  </div>
+
+  <!-- 朝堂界面 -->
+  <div id="court-screen" class="screen hidden">
+    <p class="year" id="year-label">登基元年</p>
+
+    <div class="stats">
+      <p class="stats-title">—— 国势 ——</p>
+      <p><span>国库</span><span id="treasury">5000万两</span></p>
+      <p><span>民心</span><span id="morale">80</span></p>
+      <p><span>军力</span><span id="military">75</span></p>
+    </div>
+
+    <div class="stats">
+      <p class="stats-title">—— 皇帝能力 ——</p>
+      <p><span>军事</span><span id="ab-military">50</span></p>
+      <p><span>政治</span><span id="ab-politics">50</span></p>
+      <p><span>经济</span><span id="ab-economy">50</span></p>
+      <p><span>民生</span><span id="ab-livelihood">50</span></p>
+      <p><span>改革</span><span id="ab-reform">50</span></p>
+    </div>
+
+    <div class="event">
+      <p class="event-title" id="event-title"></p>
+      <p id="event-text"></p>
+    </div>
+
+    <div class="choices" id="choices"></div>
+  </div>
+
+  <!-- 结局界面 -->
+  <div id="end-screen" class="screen hidden">
+    <p class="end-title">驾崩</p>
+    <p class="end-rating" id="final-rating"></p>
+
+    <div class="end-match">
+      <p>你的执政风格最接近：</p>
+      <p class="end-match-name" id="match-emperor"></p>
+      <p>相似度：<span id="match-similarity"></span></p>
+    </div>
+
+    <div class="end-rank-summary">
+      <p>你的综合评分：<span class="score" id="player-score"></span></p>
+      <p>历史排名：第 <span id="player-rank"></span> 名（共21名）</p>
+    </div>
+
+    <div class="rank-list">
+      <p class="rank-list-title">—— 历史排名 ——</p>
+      <div id="rank-list"></div>
+    </div>
+
+    <div class="stats end-stats">
+      <p class="stats-title">—— 国势 ——</p>
+      <p><span>最终国库</span><span id="end-treasury"></span></p>
+      <p><span>最终民心</span><span id="end-morale"></span></p>
+      <p><span>最终军力</span><span id="end-military"></span></p>
+    </div>
+
+    <div class="stats end-stats">
+      <p class="stats-title">—— 皇帝能力 ——</p>
+      <p><span>军事</span><span id="end-ab-military"></span></p>
+      <p><span>政治</span><span id="end-ab-politics"></span></p>
+      <p><span>经济</span><span id="end-ab-economy"></span></p>
+      <p><span>民生</span><span id="end-ab-livelihood"></span></p>
+      <p><span>改革</span><span id="end-ab-reform"></span></p>
+    </div>
+
+    <button type="button" id="btn-restart">【再登大宝】</button>
+  </div>
+
+  <script src="data/emperors.js"></script>
+  <script src="data/events.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

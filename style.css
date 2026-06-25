@@ -1,0 +1,194 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: "SimSun", "宋体", serif;
+  background: #f5f0e6;
+  color: #3d2914;
+  padding: 2rem;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  letter-spacing: 0.3em;
+}
+
+.screen {
+  width: 100%;
+  max-width: 520px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hidden {
+  display: none;
+}
+
+.stats {
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: 1rem 1.5rem;
+  line-height: 2;
+  font-size: 1.1rem;
+  background: #ebe3d3;
+  border: 1px solid #c4b59a;
+}
+
+.stats-title {
+  text-align: center;
+  color: #8b0000;
+  margin-bottom: 0.3rem;
+  letter-spacing: 0.2em;
+  font-size: 0.95rem;
+}
+
+.stats p {
+  display: flex;
+  justify-content: space-between;
+}
+
+.year {
+  text-align: center;
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  letter-spacing: 0.2em;
+  color: #8b0000;
+}
+
+.event {
+  width: 100%;
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: #fff;
+  border: 2px solid #8b0000;
+  line-height: 1.8;
+  font-size: 1.1rem;
+}
+
+.event-title {
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: #8b0000;
+}
+
+.choices {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+button {
+  font-family: inherit;
+  font-size: 1.1rem;
+  padding: 0.8rem 1.5rem;
+  background: #8b0000;
+  color: #ffd700;
+  border: 2px solid #5c0000;
+  cursor: pointer;
+  letter-spacing: 0.1em;
+  width: 100%;
+}
+
+button:hover {
+  background: #a00000;
+}
+
+.choice-btn {
+  text-align: left;
+}
+
+.end-title {
+  font-size: 2.5rem;
+  color: #8b0000;
+  letter-spacing: 0.5em;
+  margin-bottom: 1.5rem;
+}
+
+.end-rating {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  padding: 1rem 2rem;
+  border: 2px solid #8b0000;
+  background: #fff;
+  letter-spacing: 0.2em;
+}
+
+.end-match {
+  width: 100%;
+  margin-bottom: 1.5rem;
+  padding: 1rem 1.5rem;
+  text-align: center;
+  background: #fff;
+  border: 2px solid #8b0000;
+  line-height: 2;
+  font-size: 1.1rem;
+}
+
+.end-match-name {
+  font-size: 1.3rem;
+  color: #8b0000;
+  letter-spacing: 0.2em;
+}
+
+.end-rank-summary {
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: 1rem 1.5rem;
+  text-align: center;
+  background: #fff;
+  border: 2px solid #8b0000;
+  line-height: 2;
+  font-size: 1.1rem;
+}
+
+.end-rank-summary .score {
+  font-size: 1.4rem;
+  color: #8b0000;
+  letter-spacing: 0.15em;
+}
+
+.rank-list {
+  width: 100%;
+  margin-bottom: 1.5rem;
+  padding: 1rem 1.5rem;
+  background: #ebe3d3;
+  border: 1px solid #c4b59a;
+}
+
+.rank-list-title {
+  text-align: center;
+  color: #8b0000;
+  margin-bottom: 0.8rem;
+  letter-spacing: 0.2em;
+}
+
+.rank-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.4rem 0.6rem;
+  line-height: 1.8;
+  font-size: 1.05rem;
+}
+
+.rank-item.player {
+  background: #8b0000;
+  color: #ffd700;
+  font-weight: bold;
+  border-radius: 2px;
+}
+
+.end-stats {
+  width: 100%;
+  margin-bottom: 1rem;
+}
